@@ -77,7 +77,7 @@ const RECORDS_SHEET_TOP = 24;
 const RECORDS_DRAG_THRESHOLD = 70;
 
 export function MainScreen({
-  navigation,
+  navigation, 
 }: MainScreenProps) {
   const {
     width: screenWidth,
